@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">AI实验室</string>
+
+    <!-- Bottom / Rail Navigation -->
+    <string name="nav_learn">原理实验室</string>
+    <string name="nav_studio">训练工坊</string>
+    <string name="nav_vault">模型档案库</string>
+
+    <!-- Header & Brand -->
+    <string name="lab_subtitle">LLM 原理可视化与 1M–2M 本地实训</string>
+    <string name="offline_badge">100% 本地离线</string>
+    <string name="cd_hero_banner">AI实验室科学神经网络原理插画</string>
+    <string name="cd_vault_empty">模型档案库空状态插画</string>
+
+    <!-- Learn Lab Overview -->
+    <string name="learn_progress_title">实验探索进度</string>
+    <string name="learn_progress_subtitle">通过 6 组互动微实验，亲手触摸大语言模型从分词到生成的每一步</string>
+    <string name="learn_quick_train_cta">直达 1M–2M 训练工坊</string>
+    <string name="learn_section_experiments">核心交互微实验</string>
+    <string name="learn_status_completed">已完成</string>
+    <string name="learn_status_ready">待探索</string>
+    <string name="learn_part2_hint">该交互微实验将在下一阶段解锁开放，当前已就绪课程进度与本地数据结构</string>
+
+    <!-- Studio Overview -->
+    <string name="studio_title">1M–2M 动手训练工坊</string>
+    <string name="studio_subtitle">内置趣味中文语料与自定义 TXT，真正在手机上从零训练微型 GPT</string>
+    <string name="studio_section_corpora">可用中文语料库</string>
+    <string name="studio_section_presets">模型规模预设 (1M–2M)</string>
+    <string name="studio_corpus_builtin">内置精选</string>
+    <string name="studio_corpus_custom">自定义</string>
+    <string name="studio_chars_unit">%1$d 字</string>
+    <string name="studio_vocab_unit">词表约 %1$d</string>
+    <string name="studio_stage_notice">微型 GPT 训练引擎与监控台已预留接口，将在第 4 部分完整接入</string>
+
+    <!-- Vault Overview -->
+    <string name="vault_title">离线模型档案库</string>
+    <string name="vault_subtitle">所有权重文件（.bin）与训练曲线均保存在本机私有存储，免登录随时读取</string>
+    <string name="vault_empty_title">尚未保存训练模型</string>
+    <string name="vault_empty_desc">前往训练工坊选择语料并训练你的第一个 1M–2M 微型语言模型，训练记录与权重将自动归档于此。</string>
+    <string name="vault_go_studio">前往训练工坊</string>
+    <string name="vault_storage_stats">本地已归档 %1$d 个模型 · 占用 %2$s</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "AI实验室",
+  "description": "离线交互式大语言模型原理教学与 1M–2M 参数本地从零训练实验室",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
